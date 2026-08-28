@@ -1,0 +1,21 @@
+{
+  "date": "2026-08-28",
+  "summary": "- README.md: 2 changes",
+  "statistics": {
+    "totalFiles": 1,
+    "totalChanges": 2,
+    "mostEditedFile": "README.md",
+    "workDuration": "0h 0m",
+    "fileTypes": {
+      "md": 2
+    },
+    "peakActivityHour": "13:00-14:00",
+    "totalLinesChanged": 176
+  },
+  "projectDetails": {
+    "branch": "unknown",
+    "commitHash": "unknown",
+    "remote": "unknown",
+    "name": "unknown"
+  }
+}
